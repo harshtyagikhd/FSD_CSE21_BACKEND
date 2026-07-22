@@ -27,3 +27,6 @@
 // }
 //  console.log(add(2,1));
 //arguments:array like object
+function addNum(){
+    console.log(arguments);
+}
