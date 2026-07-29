@@ -1,0 +1,45 @@
+//create one promise that will display user name and password 
+//using resolve and if data will be rejected its display error message
+// const userPromise = new Promise((resolve, reject) => {
+//     const user = {
+//         username: "Harsh",
+//         password: "Harsh@2008"
+//     };
+//     const isValidUser = true; // Change this to false to test rejection
+//     if (isValidUser) {
+//         resolve(user);
+//     } else {
+//         reject(new Error("Invalid user credentials"));
+//     }
+// })
+// userPromise.then((user) => {
+//     console.log(`Username: ${user.username}, Password: ${user.password}`);
+// }).catch((error) => {
+//     console.error(error.message);
+// });
+// new Promise((resolve, reject) => {
+//     setTimeout(() => {
+//         let err=true;
+//         if(!err){
+//             resolve("user:CSE21","password:1234");
+//         }else{
+//             reject("error: user not found");
+//         }
+//     })
+// }).then((data) => {
+//     console.log(data);
+// }).catch((error) => {
+//     console.error(error);
+// });
+ 
+//async /await
+console.log("ths is async/await");
+async function test(){
+    console.log("1");
+    await console.log("2");
+    console.log("3");
+    console.log("4");
+    console.log("5");
+}
+test();
+console.log("6");
