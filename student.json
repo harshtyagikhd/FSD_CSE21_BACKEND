@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Sharma",
+    "age": 16,
+    "grade": "11",
+    "section": "A",
+    "email": "aarav.sharma@example.com",
+    "city": "Delhi"
+  },
+  {
+    "id": 2,
+    "name": "Priya Verma",
+    "age": 15,
+    "grade": "10",
+    "section": "B",
+    "email": "priya.verma@example.com",
+    "city": "Mumbai"
+  },
+  {
+    "id": 3,
+    "name": "Rohan Singh",
+    "age": 17,
+    "grade": "12",
+    "section": "A",
+    "email": "rohan.singh@example.com",
+    "city": "Lucknow"
+  },
+  {
+    "id": 4,
+    "name": "Ananya Gupta",
+    "age": 14,
+    "grade": "9",
+    "section": "C",
+    "email": "ananya.gupta@example.com",
+    "city": "Jaipur"
+  },
+  {
+    "id": 5,
+    "name": "Vikram Patel",
+    "age": 16,
+    "grade": "11",
+    "section": "B",
+    "email": "vikram.patel@example.com",
+    "city": "Ahmedabad"
+  },
+  {
+    "id": 6,
+    "name": "Sneha Iyer",
+    "age": 15,
+    "grade": "10",
+    "section": "A",
+    "email": "sneha.iyer@example.com",
+    "city": "Chennai"
+  },
+  {
+    "id": 7,
+    "name": "Aditya Rao",
+    "age": 17,
+    "grade": "12",
+    "section": "C",
+    "email": "aditya.rao@example.com",
+    "city": "Hyderabad"
+  },
+  {
+    "id": 8,
+    "name": "Meera Nair",
+    "age": 14,
+    "grade": "9",
+    "section": "B",
+    "email": "meera.nair@example.com",
+    "city": "Kochi"
+  },
+  {
+    "id": 9,
+    "name": "Kabir Mehta",
+    "age": 16,
+    "grade": "11",
+    "section": "C",
+    "email": "kabir.mehta@example.com",
+    "city": "Pune"
+  },
+  {
+    "id": 10,
+    "name": "Ishita Kapoor",
+    "age": 15,
+    "grade": "10",
+    "section": "A",
+    "email": "ishita.kapoor@example.com",
+    "city": "Chandigarh"
+  }
+]
