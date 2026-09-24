@@ -1,0 +1,20 @@
+[
+  {
+    "name": "John Doe",
+    "rollNumber": "12345",
+    "course": "Computer Science",
+    "email": "john.doe@example.com"
+  },
+  {
+    "name": "Jane Smith",
+    "rollNumber": "67890",
+    "course": "Mathematics",
+    "email": "jane.smith@example.com"
+  },
+  {
+    "name": "Harsh Tyagi",
+    "roll": "2503201000534",
+    "course": "B.Tech",
+    "email": "harshit534@gmail.com"
+  }
+]
