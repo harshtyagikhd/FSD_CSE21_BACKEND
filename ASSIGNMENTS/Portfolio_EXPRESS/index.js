@@ -1,7 +1,7 @@
 import express from 'express';
 import fs from 'fs';
 const app = express();
-const PORT = 2000;
+const PORT = 3000;
 app.get('/', (req, res) => {
     fs.readFile('./pages/profile.html', 'utf-8', (err, data) => {
         if (err) {
