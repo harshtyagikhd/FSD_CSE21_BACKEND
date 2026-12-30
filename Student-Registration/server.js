@@ -2,17 +2,17 @@ const express = require('express');
 const mongoose = require('mongoose');
 const cors = require('cors');
 const path = require('path');
+require('dotenv').config();
 
 const app = express();
 const PORT = 3000;
+const MONGODB_URI = process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/studentDB';
 
 // Middleware
 app.use(cors());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use(express.static(path.join(__dirname, 'public')));
-
-const mongoUri = process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/studentDB';
 
 // Student Schema & Model
 const studentSchema = new mongoose.Schema(
@@ -59,15 +59,16 @@ app.get('/students', async (req, res) => {
 });
 
 async function startServer() {
-  await mongoose.connect(mongoUri);
-  console.log(`Connected to MongoDB (${mongoose.connection.name})`);
-
-  app.listen(PORT, () => {
-    console.log(`Server running at http://localhost:${PORT}`);
-  });
+  try {
+    await mongoose.connect(MONGODB_URI);
+    console.log('Connected to MongoDB');
+    app.listen(PORT, () => {
+      console.log(`Server running at http://localhost:${PORT}`);
+    });
+  } catch (error) {
+    console.error('MongoDB connection error:', error);
+    process.exitCode = 1;
+  }
 }
 
-startServer().catch((error) => {
-  console.error('MongoDB connection error:', error);
-  process.exitCode = 1;
-});
+startServer();
