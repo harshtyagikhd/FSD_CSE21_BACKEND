@@ -3,7 +3,7 @@ import fs from 'fs'
 const fileName="student.txt";
 async function createFile(){
     try{
-        await fs.writeFile(fileName, "Name : Harshit Sahu \n Class :CSE - 21" ,"utf-8");
+        await fs.writeFile(fileName, "Name : Harsh Tyagi \nRoll No : 2500320100534 \nClass : CSE - 21" ,"utf-8");
         console.log("file created.....");
     }
     catch(err){

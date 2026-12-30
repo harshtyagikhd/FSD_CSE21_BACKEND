@@ -1,7 +1,7 @@
 const fs = require("fs");
 
 // //Create File
-fs.writeFileSync("student.txt", "Name: Harshit\nRoll No: 545")
+fs.writeFileSync("student.txt", "Name: Harsh Tyagi\nRoll No: 2500320100534")
 console.log("File created successfully");
 
 // //Read file
