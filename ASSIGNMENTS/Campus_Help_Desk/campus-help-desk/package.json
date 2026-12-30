@@ -1,7 +1,7 @@
 {
   "name": "campus-help-desk",
   "version": "1.0.0",
-  "description": "Campus Help Desk - College Mini Project for FSD Assignment 4",
+  "description": "Campus Help Desk - College Mini Project for FSD",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
@@ -12,7 +12,7 @@
     "crud",
     "express"
   ],
-  "author": "Student",
+  "author": "Harsh Tyagi (2500320100534, CSE-21)",
   "license": "ISC",
   "dependencies": {
     "express": "^4.19.2"
