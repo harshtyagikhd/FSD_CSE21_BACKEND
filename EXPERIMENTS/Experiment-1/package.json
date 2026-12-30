@@ -1,0 +1,13 @@
+{
+  "name": "experiment-1-events-and-event-loop",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Experiment 1 - EventEmitter (greet/exit), DOM-like events, and Event Loop visualization",
+  "author": "Harsh Tyagi (2500320100534, CSE-21)",
+  "license": "ISC",
+  "scripts": {
+    "part1": "node part1_custom_emitter.js",
+    "part2": "node part2_dom_events.js",
+    "part3": "node part3_event_loop.js"
+  }
+}
