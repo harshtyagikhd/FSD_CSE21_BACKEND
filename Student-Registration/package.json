@@ -2,6 +2,7 @@
   "name": "student-registration",
   "version": "1.0.0",
   "description": "Student Registration Form connected to MongoDB Compass",
+  "author": "Harsh Tyagi (2500320100534, CSE-21)",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"

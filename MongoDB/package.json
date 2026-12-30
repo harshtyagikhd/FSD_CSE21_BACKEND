@@ -2,6 +2,7 @@
   "name": "mongodb-connection-example",
   "version": "1.0.0",
   "description": "MongoDB Atlas connection example",
+  "author": "Harsh Tyagi (2500320100534, CSE-21)",
   "license": "ISC",
   "type": "module",
   "main": "index.js",
