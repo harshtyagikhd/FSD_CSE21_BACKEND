@@ -1,0 +1,2 @@
+Store your MongoDB Atlas connection string in MongoDB/.env as MONGODB_URI.
+Use MongoDB/.env.example as a placeholder template. Never commit credentials.
