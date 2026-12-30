@@ -1,0 +1,19 @@
+{
+  "name": "codesnip-server",
+  "version": "1.0.0",
+  "description": "CodeSnip Backend - Express & MongoDB API for reusable code snippets",
+  "main": "server.js",
+  "type": "module",
+  "author": "Harsh Tyagi (2500320100534, CSE-21)",
+  "license": "ISC",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}
