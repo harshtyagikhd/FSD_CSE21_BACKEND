@@ -14,5 +14,5 @@ fs.appendFileSync("student.txt", "\nBranch: CSE");
 console.log("\nFile updated successfully"); 
 
 //Delete Files
-fs.unlinkSync("student.txt", "Roll No: 545")
+fs.unlinkSync("student.txt")
 console.log("File Deleted");
